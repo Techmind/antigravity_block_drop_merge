@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Physics Drop 2048</title>
+  <script type="module" crossorigin src="/assets/index-CtTnfYYA.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CXQ6Z5vk.css">
+</head>
+
+<body>
+  <div id="game-container">
+    <div id="ui-layer">
+      <div id="danger-overlay" class="hidden"></div>
+      <div id="combo-display" class="hidden"></div>
+      <div id="score-container">
+        Score: <span id="score">0</span>
+      </div>
+      <div id="coin-container">
+        Coins: <span id="coin-balance">0</span>
+      </div>
+      <div id="preview-container">
+        Next: <span id="preview-blocks"></span>
+      </div>
+      <div id="powerups-container">
+        <button id="hammer-btn" class="powerup-btn" title="Destroy a block">🔨 100</button>
+        <button id="swap-btn" class="powerup-btn" title="Swap two blocks">🔄 150</button>
+      </div>
+      <div id="game-over-screen" class="hidden">
+        <h1>Game Over</h1>
+        <p>Final Score: <span id="final-score">0</span></p>
+        <button id="restart-btn">Restart</button>
+      </div>
+      <div id="start-screen">
+        <h1>Physics Drop 2048</h1>
+        <p>Tap to drop blocks. Merge same numbers!</p>
+        <button id="start-btn">Start Game</button>
+      </div>
+    </div>
+    <canvas id="world"></canvas>
+  </div>
+</body>
+
+</html>
